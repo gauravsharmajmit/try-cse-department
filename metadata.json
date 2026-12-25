@@ -1,0 +1,6 @@
+{
+  "name": "JMIT CSE Department",
+  "description": "Official Department of Computer Science & Engineering website for JMIT – Radaur, Haryana, India, powered by Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
